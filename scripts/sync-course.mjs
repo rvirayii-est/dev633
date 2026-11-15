@@ -14,7 +14,7 @@ import { dirname, join, posix, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const repoDir = resolve(process.argv[2] ?? process.env.COURSE_REPO ?? join(root, '..', 'java-by-building'));
+const repoDir = resolve(process.argv[2] ?? process.env.COURSE_REPO ?? join(root, '..', 'learning', 'java-by-building'));
 const outDir = join(root, 'src', 'content', 'course');
 
 const index = JSON.parse(readFileSync(join(repoDir, 'lessons', 'index.json'), 'utf8'));
