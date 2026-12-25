@@ -31,3 +31,5 @@ Prioritised. Keep it short: if everything is P0, nothing is.
    prebuilt static index rather than a heavyweight library.
 10. **A third collection for long-form writing** if a piece appears that is genuinely
     not a learning or a project.
+
+- Dependency security (2026-12-26): two build-time highs remain (domutils/css-select via svgo 4.1.0). Re-run `npm audit` after the next svgo or Astro release. Details are in `current-state.md`.
