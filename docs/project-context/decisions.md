@@ -85,6 +85,7 @@ register only.
 | Confirm which Cloudflare product serves the site (Pages or Workers static assets) | Decides whether `docs/deployment.md` or `wrangler.jsonc` is the truth; only the owner can see the Cloudflare account | Open |
 | Optional: add the default-branch ruleset (block force-push and deletion) for uniformity with the other public repos | `main` already has classic protection doing the same, so this is cosmetic | Optional, no action needed |
 | Optional: add a secret-scanner allowlist for the course lessons' localhost tutorial examples (scanner false positives) | Changes scanning configuration | Proposed, not applied |
+| Confirm the resume contact should be public (`RESUME.email` in `src/data/resume.ts`, shown on `/resume`) | It publishes a personal contact address on the live site | Pending |
 
 Upstream wait, not an approval: two build-time high advisories via `svgo` remain after
 PR #2 until `svgo` ships a fix [EB6].

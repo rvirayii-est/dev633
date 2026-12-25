@@ -12,7 +12,8 @@ Prioritised. Keep it short: if everything is P0, nothing is.
    assets and fix `docs/deployment.md` to match. Update `SITE.url` and the `Sitemap:`
    line in `public/robots.txt` only if a custom domain is attached.
 2. **Decide on a public contact address.** `SITE.email` is empty, so the about page
-   hides that row. Set it when you have an address you want published.
+   hides that row. `/resume` already shows the address in `RESUME.email`
+   (`src/data/resume.ts`); confirm it should be public (pending approval in `decisions.md`).
 3. **Browser-check the newer pages** (`/rnd`, `/resume`, `/course`) at the widths in
    `docs/TEST-EVIDENCE.md`; they have never been checked on record.
 

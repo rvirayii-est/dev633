@@ -27,7 +27,7 @@ Last meaningful site change: d6b8dd6 (2026-11-16, course sync script).
 | Two build-time high advisories via `svgo` | Waiting on an upstream `svgo` release; remain after PR #2 |
 | Hosting product (Pages vs Workers static assets) | Unconfirmed. `wrangler.jsonc` (6058689) configures Workers static assets; `docs/deployment.md` describes Pages only. Owner to confirm, then correct `docs/deployment.md` |
 | `SITE.url` and the `Sitemap:` line in `public/robots.txt` | Still `https://dev633.pages.dev`; change only if a custom domain is attached |
-| Public contact address (`SITE.email`) | Empty by choice until the owner picks one |
+| Public contact address | `SITE.email` (site-wide, about page) is empty by choice. `/resume` already publishes a contact address from `RESUME.email` in `src/data/resume.ts`; whether that should be public awaits owner confirmation (`decisions.md`) |
 
 The backlog is in `next-steps.md`; pending owner approvals are in `decisions.md`.
 
