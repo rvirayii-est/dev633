@@ -49,7 +49,7 @@ specs/            Original design reference; not part of the build
 
 ## Current architecture in one paragraph
 
-Astro 7 static site, TypeScript strict, two content collections validated with Zod,
+Astro 7 static site, TypeScript strict, three content collections (learnings, rnd, course) validated with Zod,
 hand-written CSS with custom properties, self-hosted fonts, no backend, deployed to
-Cloudflare Pages from GitHub. Client JavaScript is limited to the theme toggle, the
+Cloudflare from GitHub (Pages or Workers static assets: see `docs/CONTEXT.md`). Client JavaScript is limited to the theme toggle, the
 mobile menu, and the table-of-contents default state.

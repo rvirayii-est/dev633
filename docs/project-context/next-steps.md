@@ -1,17 +1,20 @@
 # Next steps
 
+Last updated: 2026-12-26. This is the handover file.
+
 Prioritised. Keep it short: if everything is P0, nothing is.
 
 ## P0
 
-1. **Connect Cloudflare Pages to the GitHub repository.** Settings are in
-   `docs/deployment.md`. Confirm the first deploy, then update `SITE.url` and the
-   `Sitemap:` line in `public/robots.txt` if a custom domain is attached.
+1. **Owner: merge PR #2** (dependency security fix). Merging deploys the live site.
+   After the merge, record the `main` build in `docs/TEST-EVIDENCE.md`.
+   Cloudflare already builds `main`; confirm whether it is Pages or Workers static
+   assets and fix `docs/deployment.md` to match. Update `SITE.url` and the `Sitemap:`
+   line in `public/robots.txt` only if a custom domain is attached.
 2. **Decide on a public contact address.** `SITE.email` is empty, so the about page
    hides that row. Set it when you have an address you want published.
-3. **Replace the two placeholder project case studies.** `telemetry-pulse.md` and
-   `bytevault-auth.md` are marked as starter content in their bodies. Replace them
-   with real projects or delete them.
+3. **Browser-check the newer pages** (`/rnd`, `/resume`, `/course`) at the widths in
+   `docs/TEST-EVIDENCE.md`; they have never been checked on record.
 
 ## P1
 
@@ -27,7 +30,7 @@ Prioritised. Keep it short: if everything is P0, nothing is.
 7. **Tag pages.** Categories have routes; tags do not. Worth it once tags are used
    consistently across a dozen or more entries.
 8. **Archive pagination.** Add it when the archive passes roughly 30 entries.
-9. **A search box.** Only if category browsing stops being enough, and only with a
-   prebuilt static index rather than a heavyweight library.
+9. **Search for learnings.** R&D already has search (3b9b6cd); extend it only if
+   category browsing stops being enough.
 10. **A third collection for long-form writing** if a piece appears that is genuinely
     not a learning or a project.

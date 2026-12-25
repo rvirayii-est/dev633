@@ -73,3 +73,18 @@ Fonts. One fewer third-party origin, no layout shift from a late stylesheet.
 Dark mode was absent from the sample, which only showed the toggle control. A full
 dark token set was derived. The choice is applied before first paint by an inline
 script so the page never flashes.
+
+## Pending owner approvals
+
+Self-contained list. Bracketed IDs are historical references to an earlier central
+register only.
+
+| Item | Why it needs the owner | Status (2026-12-26) |
+| --- | --- | --- |
+| Merge PR #2 (`p5/deps-security-2026-12-25`, bb7f75c): lockfile refresh that clears the critical and runtime high dependency advisories [H1] | Merging to `main` deploys the live site through Cloudflare. The preview build passes and `dist/` is unchanged apart from the version tag | Open, waiting for the owner |
+| Confirm which Cloudflare product serves the site (Pages or Workers static assets) | Decides whether `docs/deployment.md` or `wrangler.jsonc` is the truth; only the owner can see the Cloudflare account | Open |
+| Optional: add the default-branch ruleset (block force-push and deletion) for uniformity with the other public repos | `main` already has classic protection doing the same, so this is cosmetic | Optional, no action needed |
+| Optional: add a secret-scanner allowlist for the course lessons' localhost tutorial examples (scanner false positives) | Changes scanning configuration | Proposed, not applied |
+
+Upstream wait, not an approval: two build-time high advisories via `svgo` remain after
+PR #2 until `svgo` ships a fix [EB6].

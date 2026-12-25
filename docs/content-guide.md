@@ -7,7 +7,8 @@ branch. Publishing is a push.
 
 ```text
 src/content/learnings/<slug>.md  →  /learnings/<slug>
-src/content/projects/<slug>.md   →  /projects/<slug>
+src/content/rnd/<slug>.md        →  /rnd/<slug>
+src/content/course/<slug>.md     →  /course/<slug>   (generated: npm run sync:course)
 ```
 
 File names are the URL. Use lowercase words separated by hyphens, and do not rename a
@@ -42,7 +43,7 @@ Tags are free-form and unvalidated. Keep them consistent by reusing existing one
 | `github` | no | Full URL; adds the source link and terminal icon |
 | `website` | no | Full URL; adds the live link |
 | `featured` | no | `true` puts it on the home page |
-| `order` | no | Lower sorts first on `/projects`; defaults to 100 |
+| `order` | no | Lower sorts first on `/rnd`; defaults to 100 |
 | `draft` | no | `true` keeps it out of production builds |
 
 ## Writing a learning entry
