@@ -99,3 +99,20 @@ The author is Roberto Viray II. The GitHub account is
   public address is chosen.
 - The two placeholder project case studies say so in their bodies.
 - `public/og-default.svg` is a generated card, not a designed one.
+
+## Dependency security (2026-12-26)
+
+Before: GitHub Dependabot 1 critical / 20 high open; `npm audit --package-lock-only` 1 critical
+(vite 8.3.x) / 10 high (devalue, domutils, css-select, http-cache-semantics, miniflare, sharp,
+source-map-js, undici, ws, zod). After: 0 critical / 2 high / 4 moderate.
+
+Change: `npm audit fix` (in-range lockfile update only; Astro 7.3.2 -> 7.5.3, wrangler and its
+miniflare refreshed). `package.json` unchanged.
+
+Evidence (`npm ci && npm run build && npm run check`), before -> after: 71 pages built -> 71
+pages built; `astro check` 0 errors -> 0 errors, 0 warnings. A diff of the two `dist/` trees
+shows the same file list, and the only content change is the `generator` meta tag (Astro v7.5.3).
+
+Residual (high, build-time only): domutils 3.2.2 and css-select 6.0.0 via svgo 4.1.0, which
+Astro uses to optimise the site's own SVGs. svgo 4.1.0 is the latest and requires css-select
+^6, which requires domutils ^3. The fix is domutils 4, so this waits for a new svgo.
