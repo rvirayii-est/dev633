@@ -1,14 +1,20 @@
 # Current state
 
-Last updated: 2026-09-11
+Last updated: 2026-12-25 (status and branch re-checked against `origin/main` d6b8dd6; the sections below "Build status" are the 2026-09-11 record)
 
 ## Status
 
-The foundation is complete and building cleanly. What remains is content.
+Live site content grew after the foundation. Changes on `main` since 2026-09-11, from git history (not re-built or re-tested on 2026-12-25):
+
+- Projects renamed to R&D (`/rnd`, `/rnd/<slug>`), with search; RSS subscribe links dropped (2026-09-11 to 2026-09-14).
+- Resume page (`/resume`), career history, portrait and cartoon avatar, expanded tech stack (2026-09-11 to 2026-09-12).
+- Java by Building course section, 48 lessons (`/course`, `/course/<slug>`), plus its sync script (2026-11-12, 2026-11-16).
+- `wrangler.jsonc` serves `dist/` as Cloudflare Workers static assets (6058689); `docs/deployment.md` still describes Pages only. Which product serves the live site is unverified (owner to confirm).
+- `SITE.url` in `src/data/site.ts` is still `https://dev633.pages.dev`.
 
 ## Branch
 
-`feat/dev633-foundation`. Not merged to `main`; the owner decides when to merge.
+`main`. `feat/dev633-foundation` is merged into `main` (checked with `git merge-base --is-ancestor` on 2026-12-25).
 
 ## Build status
 
